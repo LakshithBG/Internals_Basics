@@ -1,0 +1,7 @@
+{
+  "registered_model_name": "shieldops-resolution-hours-predictor",
+  "version": 1,
+  "run_id": "generated-by-mlflow-on-your-machine",
+  "source_metric": "mae",
+  "source_metric_value": 3.8109
+}
